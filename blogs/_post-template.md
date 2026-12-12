@@ -49,6 +49,6 @@ I'm Brandon.
 Let's connect via the following platforms:
 [LinkedIn](https://www.linkedin.com/in/brandoebande), on
 [X as @Rogue0015](https://twitter.com/Rogue0015), or check the
-[Sessionize speaker profile](https://sessionize.com/brandon-bande/) if you want this
+[portfolio](https://www.brandonbande.co.zw) if you want this
 signal live on your stage. And if you're new here, start with
-[the talks](/#p4) — this blog is their echo.
+[the talks](/#p4) — this blog is the echo.
